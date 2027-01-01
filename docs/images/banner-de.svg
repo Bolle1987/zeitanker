@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="160" viewBox="0 0 800 160">
+<rect width="800" height="160" rx="16" fill="#2E2D36"/>
+<g transform="translate(135.27,-21.20) scale(1.9485)"><g transform="translate(4.896 4.896) scale(1.023 1.023)"><path d="M24,36 H72 V65 A7,7 0 0,1 65,72 H31 A7,7 0 0,1 24,65 Z" fill="#FFFFFF"/><path d="M24,39 V33 A7,7 0 0,1 31,26 H65 A7,7 0 0,1 72,33 V39 Z" fill="#FF8A1F"/><path d="M35.5,20 A2.5,2.5 0 0,1 38,22.5 V29.5 A2.5,2.5 0 0,1 33,29.5 V22.5 A2.5,2.5 0 0,1 35.5,20 Z M60.5,20 A2.5,2.5 0 0,1 63,22.5 V29.5 A2.5,2.5 0 0,1 58,29.5 V22.5 A2.5,2.5 0 0,1 60.5,20 Z" fill="#FFFFFF"/><path d="M48,46 V66 M42,50 H54 M37,59 C39,66 44,67 48,67 C52,67 57,66 59,59" fill="none" stroke="#2E2D36" stroke-width="4" stroke-linecap="round"/></g></g>
+<text x="321.7" y="102.4" fill="#FFFFFF" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="700">Zeitanker</text>
+</svg>
