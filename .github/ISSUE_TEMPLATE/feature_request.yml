@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest an improvement to Time Anchor.
+title: "[Feature] "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: You can write your report in English or German.
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched the existing issues and found no duplicates.
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem do you want to solve?
+      description: Describe what you are trying to do and what gets in the way.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: How should the app help?
+      description: Give an example of how you would use the feature.
+    validations:
+      required: true
